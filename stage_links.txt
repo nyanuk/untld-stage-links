@@ -1,9 +1,9 @@
 # ====================================================
 # UNTLD LIVE STAGE STREAM MANIFEST
-# Event: UNTLD Club Night
-# Start: 2026-11-29T20:00:00.000Z
-# Updated: 2026-11-29T13:02:37.867Z
-# Pushed By: lineup_created_initial_sync
+# Event: cozy [ HOME ]
+# Start: 2026-12-01T20:00:00.000Z
+# Updated: 2026-11-29T13:03:16.770Z
+# Pushed By: api_live_edit
 # ====================================================
 
 1 | TBA | Open Slot 1 | NO_LINK
