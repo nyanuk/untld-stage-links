@@ -1,11 +1,11 @@
 {
-  "event": "UNTLD Club Night",
-  "eventTitle": "UNTLD Club Night",
-  "eventStart": 1795982400,
-  "unixTime": 1795982400,
-  "eventDate": "2026-11-29T20:00:00.000Z",
-  "updatedAt": "2026-11-29T13:02:37.867Z",
-  "pushedBy": "lineup_created_initial_sync",
+  "event": "cozy [ HOME ]",
+  "eventTitle": "cozy [ HOME ]",
+  "eventStart": 1796155200,
+  "unixTime": 1796155200,
+  "eventDate": "2026-12-01T20:00:00.000Z",
+  "updatedAt": "2026-11-29T13:03:16.770Z",
+  "pushedBy": "api_live_edit",
   "backupStream": "https://www.youtube.com/watch?v=ldwP3xVxDcU",
   "activeStreamUrl": "https://stream.vrcdn.live/live/untld.live.mpd",
   "currentSlot": null,
@@ -27,8 +27,8 @@
       "twitchUrl": "",
       "logo": "",
       "avatarUrl": "",
-      "startTime": 1795982400,
-      "endTime": 1795986000
+      "startTime": 1796155200,
+      "endTime": 1796158800
     },
     {
       "slot": 2,
@@ -47,8 +47,8 @@
       "twitchUrl": "",
       "logo": "",
       "avatarUrl": "",
-      "startTime": 1795986000,
-      "endTime": 1795989600
+      "startTime": 1796158800,
+      "endTime": 1796162400
     },
     {
       "slot": 3,
@@ -67,8 +67,8 @@
       "twitchUrl": "",
       "logo": "",
       "avatarUrl": "",
-      "startTime": 1795989600,
-      "endTime": 1795993200
+      "startTime": 1796162400,
+      "endTime": 1796166000
     },
     {
       "slot": 4,
@@ -87,8 +87,8 @@
       "twitchUrl": "",
       "logo": "",
       "avatarUrl": "",
-      "startTime": 1795993200,
-      "endTime": 1795996800
+      "startTime": 1796166000,
+      "endTime": 1796169600
     }
   ],
   "manualLinks": []
