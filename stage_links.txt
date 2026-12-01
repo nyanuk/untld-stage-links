@@ -2,11 +2,11 @@
 # UNTLD LIVE STAGE STREAM MANIFEST
 # Event: cozy [ HOME ]
 # Start: 2026-12-01T20:00:00.000Z
-# Updated: 2026-11-29T14:08:29.653Z
-# Pushed By: slot_booked_2
+# Updated: 2026-12-01T08:28:56.258Z
+# Pushed By: slot_booked_1
 # ====================================================
 
-1 | TBA | Open Slot 1 | NO_LINK
+1 | TBA | NoobyMcNoot | https://stream.vrcdn.live/live/noobymcnapnoob.live.ts
 2 | TBA | sleepyneko | https://stream.vrcdn.live/live/sleepyneko.live.ts
 3 | TBA | Open Slot 3 | NO_LINK
 4 | TBA | Open Slot 4 | NO_LINK
