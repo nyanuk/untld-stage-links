@@ -4,7 +4,7 @@
   "eventStart": 1796155200,
   "unixTime": 1796155200,
   "eventDate": "2026-12-01T20:00:00.000Z",
-  "updatedAt": "2026-12-01T18:16:43.468Z",
+  "updatedAt": "2026-12-01T19:50:55.119Z",
   "pushedBy": "api_live_edit",
   "backupStream": "https://www.youtube.com/watch?v=ldwP3xVxDcU",
   "activeStreamUrl": "https://stream.vrcdn.live/live/untld.live.mpd",
@@ -69,26 +69,6 @@
       "avatarUrl": "https://cdn.discordapp.com/avatars/1173704104141398117/3e1721e06834f12a79bc2c3980579095.png?size=512",
       "startTime": 1796162400,
       "endTime": 1796166000
-    },
-    {
-      "slot": 4,
-      "slotNumber": 4,
-      "slotIndex": 3,
-      "dj": "Open Slot 4",
-      "djName": "Open Slot 4",
-      "time": "",
-      "timeStr": "",
-      "genre": "Electronic",
-      "status": "UPCOMING",
-      "streamUrl": "",
-      "vrcdn": "",
-      "vrcdnUrl": "",
-      "twitch": "",
-      "twitchUrl": "",
-      "logo": "",
-      "avatarUrl": "",
-      "startTime": 1796166000,
-      "endTime": 1796169600
     }
   ],
   "manualLinks": []
