@@ -1,14 +1,16 @@
 # ====================================================
 # UNTLD LIVE STAGE STREAM MANIFEST
-# Event: cozy [ HOME ]
-# Start: 2026-12-01T20:00:00.000Z
-# Updated: 2026-12-01T19:51:06.171Z
-# Pushed By: event_locked_in
+# Event: [ HOME 3.0 ]
+# Start: 2026-12-04T20:00:00.000Z
+# Updated: 2026-12-04T14:14:49.504Z
+# Pushed By: event_activated
 # ====================================================
 
-1 | TBA | NoobyMcNoot | https://stream.vrcdn.live/live/noobymcnapnoob.live.ts
-2 | TBA | sleepyneko | https://stream.vrcdn.live/live/sleepyneko.live.ts
-3 | TBA | DJ lil Paws | https://stream.vrcdn.live/live/djlilpawz.live.ts
+1 | TBA | DJ lil Paws | https://stream.vrcdn.live/live/djlilpawz.live.ts
+2 | TBA | Carroussel | https://stream.vrcdn.live/live/carroussel.live.ts
+3 | TBA | TheBeardedGentleman | https://stream.vrcdn.live/live/thebeardedgentleman.live.ts
+4 | TBA | MatthewMJB | https://stream.vrcdn.live/live/matthewmjb.live.ts
+5 | TBA | corrupted | https://stream.vrcdn.live/live/corrupted.live.ts
 
 # Emergency Backup Stream:
 BACKUP | https://www.youtube.com/watch?v=ldwP3xVxDcU
