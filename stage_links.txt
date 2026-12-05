@@ -2,8 +2,8 @@
 # UNTLD LIVE STAGE STREAM MANIFEST
 # Event: [ HOME 3.0 ]
 # Start: 2026-12-04T20:00:00.000Z
-# Updated: 2026-12-04T17:54:35.478Z
-# Pushed By: event_activated
+# Updated: 2026-12-05T00:43:49.348Z
+# Pushed By: api_live_edit
 # ====================================================
 
 1 | TBA | DJ lil Paws | https://stream.vrcdn.live/live/djlilpawz.live.ts
@@ -11,6 +11,7 @@
 3 | TBA | TheBeardedGentleman | https://stream.vrcdn.live/live/thebeardedgentleman.live.ts
 4 | TBA | MatthewMJB | https://stream.vrcdn.live/live/matthewmjb.live.ts
 5 | TBA | corrupted | https://stream.vrcdn.live/live/corrupted.live.ts
+6 | TBA | Joy | https://stream.vrcdn.live/live/joy.live.ts
 
 # Emergency Backup Stream:
 BACKUP | https://www.youtube.com/watch?v=ldwP3xVxDcU
