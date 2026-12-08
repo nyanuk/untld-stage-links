@@ -1,17 +1,17 @@
 # ====================================================
 # UNTLD LIVE STAGE STREAM MANIFEST
-# Event: [ HOME 3.0 ]
-# Start: 2026-12-04T20:00:00.000Z
-# Updated: 2026-12-05T00:43:49.348Z
+# Event: [ HOME 3.0 ] FOX-UP
+# Start: 2026-12-08T21:00:00.000Z
+# Updated: 2026-12-08T16:27:36.214Z
 # Pushed By: api_live_edit
 # ====================================================
 
-1 | TBA | DJ lil Paws | https://stream.vrcdn.live/live/djlilpawz.live.ts
-2 | TBA | Carroussel | https://stream.vrcdn.live/live/carroussel.live.ts
-3 | TBA | TheBeardedGentleman | https://stream.vrcdn.live/live/thebeardedgentleman.live.ts
-4 | TBA | MatthewMJB | https://stream.vrcdn.live/live/matthewmjb.live.ts
-5 | TBA | corrupted | https://stream.vrcdn.live/live/corrupted.live.ts
-6 | TBA | Joy | https://stream.vrcdn.live/live/joy.live.ts
+1 | TBA | leDinjo | https://stream.vrcdn.live/live/ledinjo.live.ts
+2 | TBA | Heelix | NO_LINK
+3 | TBA | Kronix | https://stream.vrcdn.live/live/kronixvrc.live.ts
+4 | TBA | Paris01 | https://stream.vrcdn.live/live/paris.live.ts
+5 | TBA | Nana Wunsek | https://stream.vrcdn.live/live/457dude.live.ts
+6 | TBA | M5E34 | https://stream.vrcdn.live/live/m5e34.live.ts
 
 # Emergency Backup Stream:
 BACKUP | https://www.youtube.com/watch?v=ldwP3xVxDcU
