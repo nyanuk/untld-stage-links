@@ -2,8 +2,8 @@
 # UNTLD LIVE STAGE STREAM MANIFEST
 # Event: [ HOME 3.0 ] FOX-UP
 # Start: 2026-12-08T21:00:00.000Z
-# Updated: 2026-12-08T19:29:56.260Z
-# Pushed By: api_live_edit
+# Updated: 2026-12-08T21:00:30.855Z
+# Pushed By: hidden_event_reveal
 # ====================================================
 
 1 | TBA | leDinjo | https://stream.vrcdn.live/live/ledinjo.live.ts
