@@ -2,8 +2,8 @@
 # UNTLD LIVE STAGE STREAM MANIFEST
 # Event: B-Day- NOOBYMCNOOT
 # Start: 2026-12-11T20:00:00.000Z
-# Updated: 2026-12-11T12:01:17.503Z
-# Pushed By: dj_studio_update_RamiTheDog
+# Updated: 2026-12-11T19:16:02.508Z
+# Pushed By: dj_studio_update_monastery
 # ====================================================
 
 1 | TBA | miso | https://stream.vrcdn.live/live/fiend.live.ts
@@ -13,7 +13,7 @@
 5 | TBA | Kronix | https://stream.vrcdn.live/live/kronix420.live.ts
 6 | TBA | ayaXo | https://stream.vrcdn.live/live/ayaxo.live.ts
 7 | TBA | Joy | https://stream.vrcdn.live/live/joy.live.ts
-8 | TBA | monastery | NO_LINK
+8 | TBA | monastery | https://stream.vrcdn.live/live/monastery1.live.ts
 9 | TBA | RamiTheDog | https://stream.vrcdn.live/live/ramidadog.live.ts
 
 # Emergency Backup Stream:
