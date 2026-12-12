@@ -1,20 +1,15 @@
 # ====================================================
 # UNTLD LIVE STAGE STREAM MANIFEST
-# Event: B-Day- NOOBYMCNOOT
-# Start: 2026-12-11T20:00:00.000Z
-# Updated: 2026-12-11T19:16:02.508Z
-# Pushed By: dj_studio_update_monastery
+# Event: Free For All
+# Start: 2026-12-14T20:00:00.000Z
+# Updated: 2026-12-12T21:07:41.997Z
+# Pushed By: lineup_created_initial_sync
 # ====================================================
 
-1 | TBA | miso | https://stream.vrcdn.live/live/fiend.live.ts
-2 | TBA | Crook | https://stream.vrcdn.live/live/crook.live.ts
-3 | TBA | NoobyMcNoot | https://stream.vrcdn.live/live/noobymcnapnoob.live.ts
-4 | TBA | Mauser | https://stream.vrcdn.live/live/mauser.live.ts
-5 | TBA | Kronix | https://stream.vrcdn.live/live/kronix420.live.ts
-6 | TBA | ayaXo | https://stream.vrcdn.live/live/ayaxo.live.ts
-7 | TBA | Joy | https://stream.vrcdn.live/live/joy.live.ts
-8 | TBA | monastery | https://stream.vrcdn.live/live/monastery1.live.ts
-9 | TBA | RamiTheDog | https://stream.vrcdn.live/live/ramidadog.live.ts
+1 | TBA | Open Slot 1 | NO_LINK
+2 | TBA | Open Slot 2 | NO_LINK
+3 | TBA | Open Slot 3 | NO_LINK
+4 | TBA | Open Slot 4 | NO_LINK
 
 # Emergency Backup Stream:
 BACKUP | https://www.youtube.com/watch?v=ldwP3xVxDcU
