@@ -2,14 +2,14 @@
 # UNTLD LIVE STAGE STREAM MANIFEST
 # Event: HOME - Last Friday of 2027
 # Start: 2026-12-18T20:00:00.000Z
-# Updated: 2026-12-16T14:28:35.157Z
-# Pushed By: slot_booked_6
+# Updated: 2026-12-16T17:02:00.735Z
+# Pushed By: slot_booked_4
 # ====================================================
 
 1 | TBA | miso | https://stream.vrcdn.live/live/fiend.live.ts
 2 | TBA | DJ Dolo2k | https://stream.vrcdn.live/live/djdolo2klive.live.ts
 3 | TBA | Vascare | https://stream.vrcdn.live/live/vascare.live.ts
-4 | TBA | Open Slot 4 | NO_LINK
+4 | TBA | Nanuk | https://stream.vrcdn.live/live/fiend.live.ts
 5 | TBA | Open Slot 5 | NO_LINK
 6 | TBA | Mayflower | https://stream.vrcdn.live/live/mayflower.live.ts
 7 | TBA | infotron | NO_LINK
