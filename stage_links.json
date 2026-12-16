@@ -4,8 +4,8 @@
   "eventStart": 1797624000,
   "unixTime": 1797624000,
   "eventDate": "2026-12-18T20:00:00.000Z",
-  "updatedAt": "2026-12-16T13:44:07.922Z",
-  "pushedBy": "slot_booked_3",
+  "updatedAt": "2026-12-16T13:47:07.499Z",
+  "pushedBy": "mod_addslot_7",
   "backupStream": "https://www.youtube.com/watch?v=ldwP3xVxDcU",
   "activeStreamUrl": "https://stream.vrcdn.live/live/untld.live.mpd",
   "currentSlot": null,
@@ -129,6 +129,26 @@
       "avatarUrl": "",
       "startTime": 1797642000,
       "endTime": 1797645600
+    },
+    {
+      "slot": 7,
+      "slotNumber": 7,
+      "slotIndex": 6,
+      "dj": "Open Slot 7",
+      "djName": "Open Slot 7",
+      "time": "",
+      "timeStr": "",
+      "genre": "Electronic",
+      "status": "UPCOMING",
+      "streamUrl": "",
+      "vrcdn": "",
+      "vrcdnUrl": "",
+      "twitch": "",
+      "twitchUrl": "",
+      "logo": "",
+      "avatarUrl": "",
+      "startTime": 1797645600,
+      "endTime": 1797649200
     }
   ],
   "manualLinks": []
