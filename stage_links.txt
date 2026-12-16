@@ -2,8 +2,8 @@
 # UNTLD LIVE STAGE STREAM MANIFEST
 # Event: HOME - Last Friday of 2027
 # Start: 2026-12-18T20:00:00.000Z
-# Updated: 2026-12-16T13:44:07.922Z
-# Pushed By: slot_booked_3
+# Updated: 2026-12-16T13:47:07.500Z
+# Pushed By: mod_addslot_7
 # ====================================================
 
 1 | TBA | miso | https://stream.vrcdn.live/live/fiend.live.ts
@@ -12,6 +12,7 @@
 4 | TBA | Open Slot 4 | NO_LINK
 5 | TBA | Open Slot 5 | NO_LINK
 6 | TBA | Open Slot 6 | NO_LINK
+7 | TBA | Open Slot 7 | NO_LINK
 
 # Emergency Backup Stream:
 BACKUP | https://www.youtube.com/watch?v=ldwP3xVxDcU
