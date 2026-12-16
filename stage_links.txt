@@ -2,11 +2,11 @@
 # UNTLD LIVE STAGE STREAM MANIFEST
 # Event: HOME - Last Friday of 2027
 # Start: 2026-12-18T20:00:00.000Z
-# Updated: 2026-12-16T12:41:19.616Z
-# Pushed By: lineup_created_initial_sync
+# Updated: 2026-12-16T12:44:46.172Z
+# Pushed By: slot_booked_1
 # ====================================================
 
-1 | TBA | Open Slot 1 | NO_LINK
+1 | TBA | miso | https://stream.vrcdn.live/live/fiend.live.ts
 2 | TBA | Open Slot 2 | NO_LINK
 3 | TBA | Open Slot 3 | NO_LINK
 4 | TBA | Open Slot 4 | NO_LINK
