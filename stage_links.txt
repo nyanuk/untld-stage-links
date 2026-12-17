@@ -1,9 +1,9 @@
 # ====================================================
 # UNTLD LIVE STAGE STREAM MANIFEST
-# Event: HOME - Last Friday of 2027
+# Event: [ HOME ] XMAS party :3
 # Start: 2026-12-18T20:00:00.000Z
-# Updated: 2026-12-16T19:58:13.691Z
-# Pushed By: lineup_hash_change_detected
+# Updated: 2026-12-17T18:32:13.132Z
+# Pushed By: api_live_edit
 # ====================================================
 
 1 | TBA | miso | https://stream.vrcdn.live/live/fiend.live.ts
