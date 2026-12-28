@@ -1,9 +1,9 @@
 # ====================================================
 # UNTLD LIVE STAGE STREAM MANIFEST
 # Event: HOM 3 pop-up
-# Start: 2026-12-28T20:00:00.000Z
-# Updated: 2026-12-28T17:05:21.347Z
-# Pushed By: slot_booked_3
+# Start: 2026-12-29T20:00:00.000Z
+# Updated: 2026-12-28T17:31:19.414Z
+# Pushed By: mod_booking_edit
 # ====================================================
 
 1 | TBA | Open Slot 1 | NO_LINK
