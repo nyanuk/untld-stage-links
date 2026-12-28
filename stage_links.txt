@@ -2,13 +2,13 @@
 # UNTLD LIVE STAGE STREAM MANIFEST
 # Event: HOM 3 pop-up
 # Start: 2026-12-28T20:00:00.000Z
-# Updated: 2026-12-28T16:52:37.024Z
-# Pushed By: lineup_created_initial_sync
+# Updated: 2026-12-28T17:05:21.347Z
+# Pushed By: slot_booked_3
 # ====================================================
 
 1 | TBA | Open Slot 1 | NO_LINK
 2 | TBA | Open Slot 2 | NO_LINK
-3 | TBA | Open Slot 3 | NO_LINK
+3 | TBA | Dumb0-_- | https://stream.vrcdn.live/live/dumb0.live.ts
 4 | TBA | Open Slot 4 | NO_LINK
 
 # Emergency Backup Stream:
