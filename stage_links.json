@@ -1,11 +1,11 @@
 {
   "event": "HOM 3 pop-up",
   "eventTitle": "HOM 3 pop-up",
-  "eventStart": 1798488000,
-  "unixTime": 1798488000,
-  "eventDate": "2026-12-28T20:00:00.000Z",
-  "updatedAt": "2026-12-28T17:05:21.347Z",
-  "pushedBy": "slot_booked_3",
+  "eventStart": 1798574400,
+  "unixTime": 1798574400,
+  "eventDate": "2026-12-29T20:00:00.000Z",
+  "updatedAt": "2026-12-28T17:31:19.414Z",
+  "pushedBy": "mod_booking_edit",
   "backupStream": "https://www.youtube.com/watch?v=ldwP3xVxDcU",
   "activeStreamUrl": "https://stream.vrcdn.live/live/untld.live.mpd",
   "currentSlot": null,
@@ -27,8 +27,8 @@
       "twitchUrl": "",
       "logo": "",
       "avatarUrl": "",
-      "startTime": 1798488000,
-      "endTime": 1798491600
+      "startTime": 1798574400,
+      "endTime": 1798578000
     },
     {
       "slot": 2,
@@ -47,8 +47,8 @@
       "twitchUrl": "",
       "logo": "",
       "avatarUrl": "",
-      "startTime": 1798491600,
-      "endTime": 1798495200
+      "startTime": 1798578000,
+      "endTime": 1798581600
     },
     {
       "slot": 3,
@@ -67,8 +67,8 @@
       "twitchUrl": "",
       "logo": "https://cdn.discordapp.com/avatars/445519007160729600/d1748c56ecbcc5bbab7c0a0bc58eef6d.png?size=512",
       "avatarUrl": "https://cdn.discordapp.com/avatars/445519007160729600/d1748c56ecbcc5bbab7c0a0bc58eef6d.png?size=512",
-      "startTime": 1798495200,
-      "endTime": 1798498800
+      "startTime": 1798581600,
+      "endTime": 1798585200
     },
     {
       "slot": 4,
@@ -87,8 +87,8 @@
       "twitchUrl": "",
       "logo": "",
       "avatarUrl": "",
-      "startTime": 1798498800,
-      "endTime": 1798502400
+      "startTime": 1798585200,
+      "endTime": 1798588800
     }
   ],
   "manualLinks": []
